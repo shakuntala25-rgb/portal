@@ -1,0 +1,175 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+.resume-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header-section {
+    background-color:green;
+    padding: 30px 40px;
+    display: flex;
+    /* align-items: center;
+    justify-content: f; */
+    /* gap: 25px; */
+    color: white;
+}
+
+.header-section img {
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.header-text {
+    flex: 1;         
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 2em;
+    display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+}
+
+.header-text .title {
+    font-size: 1.2em;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    font-size: 0.9em;
+}
+
+.contact-info span {
+    margin-right: 15px;
+}
+
+.contact-info a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.main-body {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.sidebar {
+    flex: 1;
+    padding: 20px 30px;
+    background-color: skyblue;
+    min-width: 250px;
+}
+
+.main-content {
+    flex: 2;
+    padding: 20px 40px;
+}
+
+
+.sidebar-section, .content-section {
+    margin-bottom: 30px;
+}
+
+.sidebar-section h2, .content-section h2 {
+    color: #4CAF50;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #4CAF50;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+}
+
+ul li::before {
+    content: '•';
+    color: #4CAF50;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.education-item {
+    margin-bottom: 15px;
+}
+
+.education-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.education-item .school {
+    margin: 0 0 3px 0;
+    font-style: italic;
+    color: #555;
+    font-size: 0.95em;
+}
+
+.education-item .details {
+    margin: 0;
+    font-size: 0.9em;
+    color: #777;
+}
+
+
+@media (max-width: 768px) {
+    .main-body {
+        flex-direction: column;
+    }
+
+    .sidebar, .main-content {
+        flex: none;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .header-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-section img {
+        margin-bottom: 15px;
+    }
+
+    .header-text h1 {
+        font-size: 1.8em;
+    }
+}
+
